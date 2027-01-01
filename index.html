@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holismo Cuántico — Código Base</title>
+  <style>
+    :root {
+      --bg: #0b1021;
+      --card: rgba(255, 255, 255, 0.04);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f3f6ff;
+      --muted: #9aa7c7;
+      --accent: #6ee7f9;
+      --accent2: #a78bfa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #162044 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.2rem;
+    }
+    .container {
+      max-width: 680px;
+      width: 100%;
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 2.5rem 1.8rem;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    .logo {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid rgba(110, 231, 249, 0.45);
+      box-shadow: 0 0 30px rgba(110, 231, 249, 0.2);
+      margin-bottom: 1.4rem;
+    }
+    h1 {
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p.subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+    .section-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin: 1.6rem 0 0.8rem;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      padding: 0.95rem 1.2rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      font-weight: 600;
+      transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    a.btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: rgba(110, 231, 249, 0.1);
+    }
+    a.btn.primary {
+      background: linear-gradient(90deg, rgba(110, 231, 249, 0.18), rgba(167, 139, 250, 0.18));
+      border-color: rgba(110, 231, 249, 0.45);
+    }
+    .socials {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.7rem;
+      margin-top: 0.6rem;
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <img src="Holismo%20cu%C3%A1ntico.png" alt="Holismo Cuántico" class="logo" />
+    <h1>Holismo Cuántico</h1>
+    <p class="subtitle">
+      Vía de la Resonancia y Código Base.<br />
+      Un marco filosófico y sistémico para comprender la unidad entre la parte y el todo.
+    </p>
+
+    <div class="section-title">Documentación Oficial</div>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/holismocuantico-ship-it/holismo-cuantico/blob/main/C%C3%93DIGO%20BASE%20-%20%20HOLISMO%20CU%C3%81NTICO.md" target="_blank">
+        📖 Leer Código Base (Español)
+      </a>
+      <a class="btn" href="https://github.com/holismocuantico-ship-it/holismo-cuantico/blob/main/base_code_quantum_holism.md" target="_blank">
+        🌐 Read Base Code (English)
+      </a>
+    </div>
+
+    <div class="section-title">Canales Oficiales</div>
+    <div class="socials">
+      <a class="btn" href="#instagram">Instagram</a>
+      <a class="btn" href="#tiktok">TikTok</a>
+      <a class="btn" href="#youtube">YouTube</a>
+    </div>
+
+    <footer>© Holismo Cuántico • Código Abierto</footer>
+  </main>
+</body>
+</html>
